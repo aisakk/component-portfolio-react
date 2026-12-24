@@ -39,7 +39,6 @@ function SectionSkills(props) {
                   </div>
                   <div className="col-lg-4 col-md-3 col-sm-3">
                     <ul>
-                      <li>WORDPRESS</li>
                       <li>POSTGRESQL</li>
                       <li>MYSQL</li>
                       <li>MONGODB</li>
@@ -102,12 +101,12 @@ function SectionSkills(props) {
                     alt="icono laravel"
                   />
                 </div>
-                <div className="container-img">
+                {/* <div className="container-img">
                   <img
                     src="imagenes/icons8-wordpress.svg"
                     alt="icono wordpress"
                   />
-                </div>
+                </div> */}
                 <div className="container-img">
                   <img
                     src="imagenes/icons8-postgresql.svg"

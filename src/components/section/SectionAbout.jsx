@@ -24,11 +24,9 @@ const startDate = new Date('2017'); // Replace with actual start date
           <img src="imagenes/isaacCompress.jpg" className="img-fluid" alt="Foto de Isaac Santaella" />
         </div>
         <div className="col-lg-8 pt-4 pt-lg-0 content" data-aos="fade-left">
-          <h3>Diseñador UI &amp; Desarrollador web.</h3>
+          <h3>Desarrollador web.</h3>
           <p className="fst-italic">
-            Me gusta diseñar aplicaciones y el modelo logico de la Base de datos, tambien desarrollar aplicaciones web, 
-            con la capacidad de resolver un problema en especifico, 
-            el cual permita al cliente estar satisfecho con el producto. 
+            Me gusta desarrollar aplicaciones y el modelo logico de la Base de datos,con la capacidad de resolver un problema en especifico, el cual permita al cliente estar satisfecho con el producto. 
           </p>
           <div className="row">
             <div className="col-lg-6">
